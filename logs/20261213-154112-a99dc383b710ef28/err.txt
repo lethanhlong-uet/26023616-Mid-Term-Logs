@@ -1,0 +1,41 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bmargog2\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bmargog2\main.py", line 11, in process_scores
+    lamtron=int(f'{trung_binh:.1f}')
+ValueError: invalid literal for int() with base 10: '6.0'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j2c5q2es\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j2c5q2es\main.py", line 11, in process_scores
+    lamtron=int(f'{trung_binh:.1f}')
+ValueError: invalid literal for int() with base 10: '10.0'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3mskinfm\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3mskinfm\main.py", line 6, in process_scores
+    trung_binh=tong/len(dic)
+               ~~~~^~~~~~~~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-51kyav39\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-51kyav39\main.py", line 11, in process_scores
+    lamtron=int(f'{trung_binh:.1f}')
+ValueError: invalid literal for int() with base 10: '7.0'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-24gqhtnp\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-24gqhtnp\main.py", line 11, in process_scores
+    lamtron=int(f'{trung_binh:.1f}')
+ValueError: invalid literal for int() with base 10: '5.0'

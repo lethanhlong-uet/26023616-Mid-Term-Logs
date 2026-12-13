@@ -1,0 +1,24 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-izhgrbnm\main.py", line 5
+    for i in range(1,n+1):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lth65igq\main.py", line 5
+    for i in range(1,n+1):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nvjj_g76\main.py", line 5
+    for i in range(1,n+1):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k3od1ycm\main.py", line 5
+    for i in range(1,n+1):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xeuak8wg\main.py", line 5
+    for i in range(1,n+1):
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h9fcm9tr\main.py", line 5
+    for i in range(1,n+1):
+IndentationError: unexpected indent

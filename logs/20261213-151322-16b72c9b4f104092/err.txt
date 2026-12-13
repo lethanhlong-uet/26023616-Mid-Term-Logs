@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gst_eg9m\main.py", line 1, in <module>
+    a,b,c=map(int.input().split())
+              ^^^^^^^^^
+AttributeError: type object 'int' has no attribute 'input'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y0u1vtoz\main.py", line 1, in <module>
+    a,b,c=map(int.input().split())
+              ^^^^^^^^^
+AttributeError: type object 'int' has no attribute 'input'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7gvv2dxa\main.py", line 1, in <module>
+    a,b,c=map(int.input().split())
+              ^^^^^^^^^
+AttributeError: type object 'int' has no attribute 'input'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a27a2v_1\main.py", line 1, in <module>
+    a,b,c=map(int.input().split())
+              ^^^^^^^^^
+AttributeError: type object 'int' has no attribute 'input'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4ove6_zk\main.py", line 1, in <module>
+    a,b,c=map(int.input().split())
+              ^^^^^^^^^
+AttributeError: type object 'int' has no attribute 'input'

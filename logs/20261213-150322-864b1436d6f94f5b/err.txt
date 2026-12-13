@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-teltrpjo\main.py", line 1
+    a1,b1,c1,a2,b2,a3=map(in,,input().split())
+                          ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8xtvv9t7\main.py", line 1
+    a1,b1,c1,a2,b2,a3=map(in,,input().split())
+                          ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-or5ou9n1\main.py", line 1
+    a1,b1,c1,a2,b2,a3=map(in,,input().split())
+                          ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4loxn940\main.py", line 1
+    a1,b1,c1,a2,b2,a3=map(in,,input().split())
+                          ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-upl0qfi7\main.py", line 1
+    a1,b1,c1,a2,b2,a3=map(in,,input().split())
+                          ^^
+SyntaxError: invalid syntax

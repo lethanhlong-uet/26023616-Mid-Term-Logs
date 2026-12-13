@@ -1,0 +1,9 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yfk6b5i9\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yfk6b5i9\main.py", line 6, in process_scores
+    trung_binh=tong/len(dic)
+               ~~~~^~~~~~~~~
+ZeroDivisionError: division by zero

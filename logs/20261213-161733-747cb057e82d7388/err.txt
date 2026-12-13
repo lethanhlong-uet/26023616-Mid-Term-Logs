@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cpwimacg\main.py", line 7, in <module>
+    lst.append(so[i])
+               ~~^^^
+IndexError: list index out of range

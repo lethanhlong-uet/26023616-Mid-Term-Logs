@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0i155bka\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0i155bka\main.py", line 12, in process_scores
+    return(int(lamtron),lst)
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '6.0'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sl36l3xv\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sl36l3xv\main.py", line 12, in process_scores
+    return(int(lamtron),lst)
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '10.0'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f7u3ay3y\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f7u3ay3y\main.py", line 6, in process_scores
+    trung_binh=tong/len(dic)
+               ~~~~^~~~~~~~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ptsf7had\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ptsf7had\main.py", line 12, in process_scores
+    return(int(lamtron),lst)
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '7.0'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pku0s7pv\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pku0s7pv\main.py", line 12, in process_scores
+    return(int(lamtron),lst)
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '5.0'

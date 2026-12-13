@@ -1,0 +1,18 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p7fdxlpn\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p7fdxlpn\main.py", line 6, in process_scores
+    trung_binh=tong/len(dic)
+               ~~~~^~~~~~~~~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kpwy1695\main.py", line 16, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kpwy1695\main.py", line 6, in process_scores
+    trung_binh=tong/len(dic)
+               ~~~~^~~~~~~~~
+ZeroDivisionError: division by zero
