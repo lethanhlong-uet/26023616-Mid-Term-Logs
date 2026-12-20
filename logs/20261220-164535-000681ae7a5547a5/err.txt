@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gfzm5zfy\main.py", line 12, in <module>
+    print(nhieunhat(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gfzm5zfy\main.py", line 2, in nhieunhat
+    nhat=arr.count(arr[0])
+         ^^^^^^^^^
+AttributeError: 'map' object has no attribute 'count'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nz5v2n64\main.py", line 12, in <module>
+    print(nhieunhat(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nz5v2n64\main.py", line 2, in nhieunhat
+    nhat=arr.count(arr[0])
+         ^^^^^^^^^
+AttributeError: 'map' object has no attribute 'count'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zkdjdqz4\main.py", line 12, in <module>
+    print(nhieunhat(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zkdjdqz4\main.py", line 2, in nhieunhat
+    nhat=arr.count(arr[0])
+         ^^^^^^^^^
+AttributeError: 'map' object has no attribute 'count'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7sww27z5\main.py", line 12, in <module>
+    print(nhieunhat(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7sww27z5\main.py", line 2, in nhieunhat
+    nhat=arr.count(arr[0])
+         ^^^^^^^^^
+AttributeError: 'map' object has no attribute 'count'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dz3hskpo\main.py", line 12, in <module>
+    print(nhieunhat(arr))
+          ~~~~~~~~~^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dz3hskpo\main.py", line 2, in nhieunhat
+    nhat=arr.count(arr[0])
+         ^^^^^^^^^
+AttributeError: 'map' object has no attribute 'count'

@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dh9h0ilf\main.py", line 3, in <module>
+    max=a[0:k+1]
+        ~^^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c3q0jv97\main.py", line 3, in <module>
+    max=a[0:k+1]
+        ~^^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-aaq5jsam\main.py", line 3, in <module>
+    max=a[0:k+1]
+        ~^^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_s3kjgew\main.py", line 3, in <module>
+    max=a[0:k+1]
+        ~^^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xrrdmfnu\main.py", line 3, in <module>
+    max=a[0:k+1]
+        ~^^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sj97lvmv\main.py", line 3, in <module>
+    max=a[0:k+1]
+        ~^^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4zkgrp41\main.py", line 3, in <module>
+    max=a[0:k+1]
+        ~^^^^^^^
+TypeError: 'int' object is not subscriptable

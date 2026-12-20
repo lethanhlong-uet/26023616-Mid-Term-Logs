@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-74w2a2cj\main.py", line 2
+    for i in
+            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-khlfb0ym\main.py", line 2
+    for i in
+            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-momoovfk\main.py", line 2
+    for i in
+            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5tfvqlhp\main.py", line 2
+    for i in
+            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-aoc6hpky\main.py", line 2
+    for i in
+            ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-op0tgaq_\main.py", line 2
+    for i in
+            ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gvrvo79w\main.py", line 2
+    for i in
+            ^
+SyntaxError: invalid syntax

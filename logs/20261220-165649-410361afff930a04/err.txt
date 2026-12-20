@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9xxtvp7b\main.py", line 7
+    if lst[i] in not lst:
+                 ^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kw7n_9jj\main.py", line 7
+    if lst[i] in not lst:
+                 ^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2x_ibw0c\main.py", line 7
+    if lst[i] in not lst:
+                 ^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-akgd17nq\main.py", line 7
+    if lst[i] in not lst:
+                 ^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gnsh5s61\main.py", line 7
+    if lst[i] in not lst:
+                 ^^^
+SyntaxError: invalid syntax

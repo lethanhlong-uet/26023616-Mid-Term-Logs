@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-06gz93vk\main.py", line 10
+    return (sodcchon "xuat hien nhieu nhat, som nhat" nhat "lan")    
+                                                      ^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mv2nsv5v\main.py", line 10
+    return (sodcchon "xuat hien nhieu nhat, som nhat" nhat "lan")    
+                                                      ^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i5ljlyto\main.py", line 10
+    return (sodcchon "xuat hien nhieu nhat, som nhat" nhat "lan")    
+                                                      ^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hc3mj2rt\main.py", line 10
+    return (sodcchon "xuat hien nhieu nhat, som nhat" nhat "lan")    
+                                                      ^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-41kvy9xy\main.py", line 10
+    return (sodcchon "xuat hien nhieu nhat, som nhat" nhat "lan")    
+                                                      ^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?

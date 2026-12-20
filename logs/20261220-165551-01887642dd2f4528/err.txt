@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jzowzdf3\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-q3b6b68f\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ysfixeko\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u6wvmvh8\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mddht8kp\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x2ztyzy6\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9gq262pc\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-q0risatn\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kcadp3nw\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1e67bdoo\main.py", line 7, in <module>
+    if lst[i] not in lst:
+       ~~~^^^
+IndexError: list index out of range

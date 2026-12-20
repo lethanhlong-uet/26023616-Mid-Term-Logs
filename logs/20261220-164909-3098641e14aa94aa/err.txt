@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-w35x40q2\main.py", line 10
+    return sodcchon xuat hien nhieu nhat, som nhat nhat lan    
+                    ^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1k51875n\main.py", line 10
+    return sodcchon xuat hien nhieu nhat, som nhat nhat lan    
+                    ^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_v48z4f6\main.py", line 10
+    return sodcchon xuat hien nhieu nhat, som nhat nhat lan    
+                    ^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d5rcxzlo\main.py", line 10
+    return sodcchon xuat hien nhieu nhat, som nhat nhat lan    
+                    ^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tc6bd4t6\main.py", line 10
+    return sodcchon xuat hien nhieu nhat, som nhat nhat lan    
+                    ^^^^
+SyntaxError: invalid syntax

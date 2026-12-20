@@ -1,0 +1,10 @@
+=== #1 ===
+(2, 'xuat hien nhieu nhat, som nhat,', 3, 'lan')
+=== #2 ===
+(1, 'xuat hien nhieu nhat, som nhat,', 3, 'lan')
+=== #3 ===
+(10, 'xuat hien nhieu nhat, som nhat,', 4, 'lan')
+=== #4 ===
+(1, 'xuat hien nhieu nhat, som nhat,', 4, 'lan')
+=== #5 ===
+(4, 'xuat hien nhieu nhat, som nhat,', 5, 'lan')
