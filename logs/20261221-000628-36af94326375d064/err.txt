@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9nwjmitd\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 4 6 7 9 10 12'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f6523kld\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '4 3 2 6 7 1 8 9 10 0 5 8 9'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5ir0i1uv\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '5 4 3 2 1'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sd1adi5l\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '5 1 4 4 2 2 2 3 3 0 3 3 4 4 4 1 5 5 5 2 6'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-owyh3iyj\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '10 9 8 7 1 1 1 2 2 0 2 2 3 3 3 1 4 4 2 5 5 5 3 6 6'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p2o2picx\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 4 6 7 9 10 12'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yk840zyq\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '4 3 2 6 7 1 8 9 10 0 5 8 9'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7uk78bdx\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '5 4 3 2 1'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rakcr3v6\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '5 1 4 4 2 2 2 3 3 0 3 3 4 4 4 1 5 5 5 2 6'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kk39ok8s\main.py", line 3, in <module>
+    res = int("".join(s))
+ValueError: invalid literal for int() with base 10: '10 9 8 7 1 1 1 2 2 0 2 2 3 3 3 1 4 4 2 5 5 5 3 6 6'
