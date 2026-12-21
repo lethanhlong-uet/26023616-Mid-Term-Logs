@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-chsm6kj1\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zha_mjr4\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ltw6nseh\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xni60szb\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nob4z_my\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8fbfhb7q\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-swoie3hb\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3_b_lzkt\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k9jveifa\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qrfgljlw\main.py", line 6, in <module>
+    for i,h in dct.items():
+               ^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'

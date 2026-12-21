@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6rfe8csr\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'dog'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gd_gipu1\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'i'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xaw5anof\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'dog'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mazfjunk\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'cat'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gdmd1o56\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'bear'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i34r988l\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'code'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gsb3jfqb\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'a'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fpe2cqtu\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'zulu'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5n5k7dzd\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'zebra'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_tofbyuc\main.py", line 4, in <module>
+    dct[i]=dct.get(i,0)+dct[i]
+                        ~~~^^^
+KeyError: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaab'

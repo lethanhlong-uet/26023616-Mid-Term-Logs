@@ -1,0 +1,20 @@
+=== #1 ===
+{'dog': 1}
+=== #2 ===
+{'i': 1, 'love': 1, 'python': 1}
+=== #3 ===
+{'dog': 2, 'cat': 1}
+=== #4 ===
+{'cat': 2, 'dog': 2, 'bear': 1}
+=== #5 ===
+{'bear': 4, 'dog': 4, 'cat': 4, 'fox': 3, 'ant': 3, 'bee': 3}
+=== #6 ===
+{'code': 20, 'data': 15, 'algo': 15, 'loop': 10, 'sort': 10, 'hash': 5, 'tree': 5, 'list': 5, 'dict': 5, 'node': 5, 'edge': 5, 'heap': 4, 'stack': 4, 'queue': 4, 'graph': 4, 'array': 4, 'bit': 3, 'int': 3, 'str': 3, 'map': 4, 'set': 3, 'key': 2, 'val': 2, 'top': 2, 'min': 2, 'max': 2, 'sum': 2, 'len': 2, 'pow': 2, 'abs': 2, 'mod': 2, 'div': 2, 'add': 2, 'sub': 2, 'mul': 2, 'xor': 2, 'and': 2, 'not': 2, 'big': 1, 'mid': 1, 'low': 1, 'run': 1, 'end': 1, 'win': 1, 'bad': 1, 'yes': 1, 'non': 1, 'one': 1, 'two': 1, 'six': 1, 'ten': 1, 'all': 1, 'any': 1, 'few': 1, 'new': 1, 'old': 1, 'red': 1, 'sky': 1, 'sun': 1, 'sea': 1, 'ice': 1, 'air': 1, 'box': 1, 'cup': 1, 'pen': 1, 'bag': 1, 'hat': 1, 'car': 1, 'bus': 1, 'zoo': 1, 'fox': 1, 'dog': 1, 'cat': 1, 'bat': 1, 'owl': 1, 'ant': 1, 'bee': 1}
+=== #7 ===
+{'a': 6, 'aa': 7, 'aaa': 7, 'aaaa': 6, 'aaaaa': 5, 'b': 6, 'ba': 6, 'baa': 6, 'baaa': 5, 'ab': 5, 'aba': 5, 'abab': 5, 'aab': 4, 'aaba': 5, 'z': 5, 'zz': 5, 'zzz': 4, 'zzzz': 3, 'za': 4, 'zaz': 4, 'zaza': 3, 'az': 3, 'aza': 3, 'azaz': 3, 'c': 5, 'cc': 4, 'ccc': 4, 'cccc': 2}
+=== #8 ===
+{'zulu': 3, 'yankee': 3, 'xray': 3, 'whiskey': 3, 'victor': 3, 'uniform': 3, 'tango': 3, 'sierra': 3, 'romeo': 3, 'quebec': 3, 'papa': 3, 'oscar': 3, 'november': 3, 'mike': 3, 'lima': 3, 'kilo': 3, 'juliett': 3, 'india': 3, 'hotel': 3, 'golf': 3, 'foxtrot': 3, 'echo': 3, 'delta': 3, 'charlie': 3, 'bravo': 3, 'alpha': 3, 'north': 3, 'south': 3, 'east': 3, 'west': 3, 'up': 3, 'down': 3, 'left': 3, 'right': 3, 'high': 3, 'low': 3, 'fast': 3, 'slow': 3, 'hot': 3, 'cold': 3, 'big': 3, 'small': 3, 'new': 3, 'old': 3, 'good': 3, 'bad': 3, 'true': 3, 'false': 3, 'yes': 3, 'no': 3}
+=== #9 ===
+{'zebra': 6, 'apple': 9, 'mango': 7, 'banana': 4, 'cherry': 3, 'date': 3, 'elderberry': 3, 'fig': 3, 'grape': 3, 'honeydew': 3, 'kiwi': 3, 'lemon': 3, 'nectarine': 3, 'orange': 3, 'papaya': 3, 'quince': 3, 'raspberry': 3, 'strawberry': 3, 'tangerine': 3, 'watermelon': 3, 'apricot': 2, 'blueberry': 2, 'blackberry': 2, 'cantaloupe': 2, 'coconut': 2, 'cranberry': 2, 'dragonfruit': 2, 'durian': 2, 'guava': 2, 'jackfruit': 2, 'kumquat': 2, 'lime': 2, 'lychee': 2, 'mulberry': 2, 'olive': 2, 'peach': 2, 'pear': 2, 'persimmon': 2, 'pineapple': 2, 'plum': 2, 'pomegranate': 2, 'pomelo': 2, 'starfruit': 2}
+=== #10 ===
+{'aaaaaaaaaaaaaaaaaaaaaaaaaaaaab': 5, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa': 5, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaac': 5, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaad': 5, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaae': 5, 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbba': 4, 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb': 4, 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbc': 4, 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbd': 4, 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbe': 4, 'ccccccccccccccccccccccccccccba': 4, 'ccccccccccccccccccccccccccccbb': 4, 'ccccccccccccccccccccccccccccbc': 4, 'cccccccccccccccccccccccccccccd': 4, 'ccccccccccccccccccccccccccccce': 4, 'x': 2, 'y': 2, 'z': 2, 'w': 2, 'v': 2, 'u': 2, 't': 2, 's': 2, 'r': 2, 'q': 1, 'p': 1, 'o': 1, 'n': 1, 'm': 1, 'l': 1, 'k': 1, 'j': 1, 'i': 1, 'h': 1, 'g': 1, 'f': 1, 'e': 1, 'd': 1, 'c': 1, 'b': 1, 'a': 1}
